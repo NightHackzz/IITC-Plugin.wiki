@@ -9,8 +9,8 @@
 - [航空写真](http://maps.gsi.go.jp/development/ichiran.html#seamlessphoto)
 
 ## 導入
-[ダウンロード＆インストールはここを選択](https://raw.githubusercontent.com/NightHackzz/IITC-Plugin/master/basemap-gsi-cyber-japan.user.js)  
-**自動的にIITCが表示するインストール画面に切り替わるはずです。**
+**[ダウンロード＆インストールはここを選択](https://raw.githubusercontent.com/NightHackzz/IITC-Plugin/master/basemap-gsi-cyber-japan.user.js)**<br>
+自動的にIITCが表示するインストール画面に切り替わるはずです。
 
 ## 使い方
 BASE LAYERに以下2つのレイヤーが現れますので、選択してください。
