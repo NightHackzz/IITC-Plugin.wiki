@@ -6,6 +6,7 @@
 航空写真の方は、少々古いようなのでおまけとして考えて下さい。
 
 - [標準地図](http://maps.gsi.go.jp/development/ichiran.html#std)
+- [淡色地図](http://maps.gsi.go.jp/development/ichiran.html#pale)
 - [航空写真](http://maps.gsi.go.jp/development/ichiran.html#seamlessphoto)
 
 ## 導入
@@ -15,6 +16,7 @@
 ## 使い方
 BASE LAYERに以下2つのレイヤーが現れますので、選択してください。
 - 標準地図:「Japan GSI Standard」
+- 淡色地図:「Japan GSI Pale」
 - 航空写真:「Japan GSI Seamless」
 
 ## 利用条件
